@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Desktop Assistant (Jarvis)
 
 ## Intern Details
@@ -32,3 +33,6 @@ Desktop Assistant (Jarvis) is a Python based voice assistant that can:
 pip install -r requirements.txt
 
 python main.py
+=======
+# jarvis-assistant
+>>>>>>> 974306b153b989acc4e91a3f0ebc01b32c7f3cab
